@@ -1,0 +1,18 @@
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.box::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  background: conic-gradient(from 45deg, #D300C5, #FF373A, #FFC90A, #FF373A, #D300C5);
+  z-index: -1;
+  border-radius: 100%;
+  height: 77px;
+}
