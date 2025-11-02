@@ -7,6 +7,7 @@ import messenger from "../assets/messenger.png";
 export default function StorySlider() {
    const [storyList, setStoryList] = useState([]);
 
+   console.log("users: ", users);
    useEffect(() => {
       function sortList() {
          const userArr = users.filter((user) => user.username !== loggedIn);
@@ -34,7 +35,7 @@ export default function StorySlider() {
                <div className="relative">
                   <img src={messenger} alt="messenger-icon" className="w-7 h-7" />
                   <div className="absolute -top-1 -right-1 bg-red-500 rounded-full w-[19px] h-[19px] text-center text-white font-semibold text-[12px]">
-                     {storyList[0].unreadMessages}
+                     {storyList[0]?.unreadMessages}
                   </div>
                </div>
             </div>
